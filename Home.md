@@ -1,1 +1,1 @@
-Nosso jogo da forca foi criado pelo @techwithtim que utilizamos como base para o nosso projeto, porém temos o diferencial de ter tela de inicio,possibilidades de temas,sistema de vida e a janela de créditos
+Nosso modelo de jogo da forca foi criado pelo @techwithtim que utilizamos como base para o nosso projeto, porém temos o diferencial de ter tela de inicio,possibilidades de temas,sistema de vida e a janela de créditos
